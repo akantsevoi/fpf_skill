@@ -20,6 +20,7 @@ from pathlib import Path
 SKILL = Path(__file__).resolve().parent.parent
 ROOT_FILES = {
     "FPF-Spec.md", "FPF-LIBRARY-REFERENCE.md", "Readme.md", "USING-FPF.md", "LICENSE", "LICENSING.md",
+    "CHANGELOG.md",
     "Narrativization-and-Narrative-Studies-Principles-Framework.md",
 }
 PUBLICATION_DIRS = ("DPFs/", "Engineering DPF Suite/", "Foundational Thinking DPF Suite/")

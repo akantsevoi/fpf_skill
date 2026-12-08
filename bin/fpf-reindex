@@ -83,7 +83,7 @@ def main():
 
     catalog = []
     for path in sorted(ROOT.rglob("*.md")):
-        if path.name in ("Readme.md", "README.md", "USING-FPF.md", "LICENSING.md") or "REFERENCE" in path.name:
+        if path.name in ("Readme.md", "README.md", "USING-FPF.md", "LICENSING.md", "CHANGELOG.md") or "REFERENCE" in path.name:
             continue
         for ident, level, start, end, nbytes, title in index_file(path):
             if level == 2 and (path == SPEC or ident != "practical-entries"):

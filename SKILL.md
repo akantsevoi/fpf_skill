@@ -7,7 +7,7 @@ description: Apply the pinned First Principles Framework (FPF) ecosystem to a re
 
 FPF Library supplies connected methods for engineering, research, learning, management, and mixed human/AI work. The complete pinned publication set is under `spec/`. Its source revision is in `spec/VERSION` and `spec/SOURCE.json`. This is a deliberate snapshot: normal use neither checks upstream nor changes it.
 
-**First read `spec/USING-FPF.md`** when applying the framework. Do not load the huge Core file wholesale; retrieve its relevant sections. `spec/Readme.md` introduces the Library. `spec/DPFs/README.md` locates four Suites and standalone frameworks. `spec/FPF-LIBRARY-REFERENCE.md` explains their architecture and document identities. Suite READMEs and Architectural References explain connected contributions. A locator does not replace a pattern's method and conditions.
+**First read `spec/USING-FPF.md`** when applying the framework. Do not load the huge Core file wholesale; retrieve its relevant sections. `spec/Readme.md` introduces the Library. `spec/DPFs/README.md` locates four Suites and standalone frameworks. `spec/FPF-LIBRARY-REFERENCE.md` explains their architecture and document identities. Suite READMEs and Architectural References explain connected contributions. `spec/CHANGELOG.md` says what recent editions changed; read it directly, since `search-all` and `locate` skip it. A locator does not replace a pattern's method and conditions.
 
 ## Retrieval
 
@@ -37,7 +37,7 @@ Commands may be run with `python3` if the executable bit is unavailable. Core se
 2. **Use the project's actual context.** Read the relevant files the user identifies or obtain the facts in conversation: subject, intended use, current difficulty, constraints, observations, and decision authority. Do not store private project material in this shared snapshot. Ask only for a missing fact that changes the next truthful result.
 3. **Route by the current question.** If a pattern is named, retrieve it directly. Otherwise search the available publications together, including DPFs and Suite References when the question crosses domains. Core ordinary entries and cards are useful routes, not a required gateway or a universal sequence. Compare candidates by Situation, Question, first result, and stop conditions.
 4. **Read the selected substantive pattern.** Check its Problem frame, Solution, relevant conditions and dependencies. Inspect only the branch that fits. Follow a connected Reference answer when several contributions must meet. `E.11.PUA` helps apply a selected Solution; `E.11.PUR` is for ordering candidate uses, not every task.
-5. **Return the first useful result, or an honest stop.** When its connection to the original question is uncertain, apply `C.39.QR`. Recover the question independently of the proposed answer; establish what the partial result warrants and what work remains. Use `C.39.WA` when the missing contribution is an account of a whole subject and its relations. Stop when the result is sufficient for the requested use.
+5. **Return the first useful result, or an honest stop.** When its connection to the original question is uncertain, or the question was restated or delegated, apply `C.39.QR`. Recover the question independently of the proposed answer; establish what the partial result warrants and what work remains. Use `C.39.WA` when the missing contribution is an account of a whole subject and its relations. Use `C.39.SA` to choose which parts and wholes matter and what a model must distinguish. Stop when the result is sufficient for the requested use.
 
 ### Answer order
 
@@ -68,6 +68,7 @@ If that is sufficient and no downstream identity, application, publication, or r
 - Human learning and capability change: `spec/DPFs/Human Capability Engineering DPF Suite/README.md`. Obtaining a result through help does not establish learning. Do not transfer human learning methods unchanged to AI agents.
 - Algorithmic, mathematical, physical, modeling, or notation questions: `spec/DPFs/Foundational Thinking DPF Suite/README.md` and Reference, then the relevant DPF.
 - Research, decision design, explanation, narrative and other standalone fields: `spec/DPFs/README.md`, then the supplying framework under `spec/DPFs/`.
+- A conclusion or guide that claims more than its grounds cover: Core `C.39.GA`. What "higher", "next level" or "at every scale" lets you conclude: Core `C.29.PO`.
 - Method construction and open-ended development: Core `C.39` and `C.40.OD`, with actual domain methods. A completed task alone does not establish continuing development.
 - Thinking operations connected to work, learning and further development: `spec/FPF-LIBRARY-REFERENCE.md`, `Library.Reference:9.4`. Select the missing contribution; the repertoire is not a required sequence.
 - Kata process improvement: Core `E.23:4.4.1` (level-5 heading, not indexed; read it via `fpf get E.23:4.4`). Coaching that reasoning: `HCD.9:4.10`. Use `Library.Reference:6.5.3.4` when process improvement, coaching and organizational support must connect.
@@ -79,7 +80,7 @@ The current Core entries are generated from the edition with `fpf cards`; Suite 
 
 - FPF Core is upstream. A project's own ontology or framework depends on FPF; never rewrite Core to match local practice (`E.5.3` Unidirectional Dependency).
 - "LPF" is not a separate artifact. The spec says *local practice framework*, authored through the same `E.4.DPF` pattern as a domain framework.
-- Authoring a DPF/LPF is not a starting move. Route it through `SOTA-PORTFOLIO`: try cheaper reuse or a contribution first, open a framework decision (`E.4.PFAD`) only for a recurring unmet problem, and stop at the first adequate maintained or one-off result. A source pack or proposal is not a framework by appearance.
+- Authoring a DPF/LPF is not a starting move. Route it through `SOTA-PORTFOLIO`: try cheaper reuse or a contribution first, open a product decision (`E.4.PFAD`) only for a recurring unmet problem, and stop when the result answers the commission. If a framework is warranted, author it under `E.4.DPF`. A source pack or proposal is not a framework by appearance.
 - FPF is too heavy when the task is small, feedback is fast and cheap, vocabulary is stable, and the decision will not be reused or audited. Say so rather than applying it.
 
 ## Refreshing the pinned snapshot

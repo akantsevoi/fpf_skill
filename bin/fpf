@@ -240,6 +240,8 @@ def cmd_search_all(rows, args):
     hits = 0
     for file in sorted((SKILL / "spec").rglob("*.md")):
         path = file.relative_to(SKILL / "spec")
+        if path.name == "CHANGELOG.md":
+            continue  # edition notes, not methods; they would use up the hit limit first
         with file.open(encoding="utf-8") as fh:
             for n, line in enumerate(fh, 1):
                 match = pat.search(line)
